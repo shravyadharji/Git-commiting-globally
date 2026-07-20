@@ -1,1 +1,7 @@
+<<<<<<< HEAD
+Hello Cmrcet
+hi 
+=======
 Hello DevOps 
+hi
+>>>>>>> feature
